@@ -1,0 +1,5 @@
+---
+import Editor from '../Editor.jsx'
+if (import.meta.env.PUBLIC_SANITY_PROJECT_ID && import.meta.env.PROD) return Astro.redirect('/admin/')
+---
+<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#ffffff"/><meta name="robots" content="noindex"/><link rel="icon" href="/assets/PC Logo_Icon_RGB.png"/><title>Dashboard • Poplitically Correct</title><style>body{margin:0}</style></head><body><Editor dashboard client:only="react"/></body></html>

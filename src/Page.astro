@@ -1,0 +1,25 @@
+---
+import Site from './Site.jsx'
+import { snapshot as published } from './snapshot'
+import {metadata} from "./metadata"
+import { imageSrc, initial } from './model'
+import { design } from './design'
+const snapshot=await published
+const paper=design(snapshot||initial).paper
+const {episode,privacy,watch,missing}=Astro.props
+const {title,description,canonical,image,schema,card}=metadata({base:Astro.site,site:snapshot,episode,watch,privacy,missing})
+---
+<!doctype html><html lang="en" style={`background:${paper}`}><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="theme-color" content={paper}/>
+<title>{title}</title><meta name="description" content={description}/>
+{missing?<meta name="robots" content="noindex" data-missing="true"/>:<link rel="canonical" href={canonical}/>}
+<meta property="og:type" content="website"/><meta property="og:url" content={canonical}/>
+<meta property="og:title" content={title}/><meta property="og:description" content={description}/>
+<meta property="og:image" content={image}/><meta property="og:image:alt" content={title}/>
+<meta name="twitter:card" content={card}/>
+{schema&&<script type="application/ld+json" is:inline set:html={JSON.stringify(schema).replace(/</g,'\\u003c')}/>}
+<link rel="icon" href={imageSrc(snapshot?.appearance?.favicon)||"/assets/PC Logo_Icon_RGB.png"}/>
+<link rel="alternate" type="application/rss+xml" href="https://anchor.fm/s/1004fde1c/podcast/rss"/>
+<style is:global>body{margin:0}</style>
+</head><body style={`background:${paper}`}><Site client:load snapshot={snapshot} missing={missing} watch={watch} privacy={privacy} id={episode?.id} project={import.meta.env.PUBLIC_SANITY_PROJECT_ID} dataset={import.meta.env.PUBLIC_SANITY_DATASET||'production'}/></body></html>

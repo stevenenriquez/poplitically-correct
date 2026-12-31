@@ -1,0 +1,250 @@
+.pc .extra {
+  border-top: 1px solid var(--line);
+  padding: clamp(38px, 5cqw, 75px) 0;
+}
+.pc .extra > small,
+.pc .tile small,
+.pc .stars,
+.pc .extraLink {
+  color: var(--blue);
+}
+.pc .extra > h2 {
+  margin: 12px 0 24px;
+}
+.pc .tileGrid {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  margin-top: 34px;
+}
+.pc .tile {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 25px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.pc .tile h3,
+.pc .tile blockquote,
+.pc .tile p {
+  margin: 0;
+  white-space: pre-line;
+}
+.pc .tile h3 {
+  font-size: clamp(21px, 2cqw, 28px);
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+.pc .tile p {
+  font-size: 16px;
+  max-width: 65ch;
+}
+.pc .tile a,
+.pc .tile button {
+  text-align: left;
+  max-width: 100%;
+}
+.pc .tile svg {
+  flex: none;
+}
+.pc .tile .extraLink {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-weight: 750;
+}
+.pc .tile .pill,
+.pc .starter .tile .round {
+  margin-top: auto;
+}
+.pc .tile .pill {
+  padding: 12px 18px;
+}
+.pc .starter .tile,
+.pc .reviews .tile {
+  background: color-mix(in srgb, var(--blue) 5%, var(--paper));
+  border-color: var(--blue);
+}
+.pc .starter .tile h3 {
+  margin-bottom: 12px;
+}
+.pc .tile .monogram {
+  font: 700 30px var(--display);
+  display: grid;
+  place-items: center;
+  border-radius: 100%;
+  background: var(--accent);
+  color: var(--seal-text, #171627);
+  width: 72px;
+  height: 72px;
+}
+.pc .tile:nth-child(even) .monogram {
+  background: var(--blue);
+  color: var(--inverse);
+}
+.pc .tilePhoto {
+  width: 100%;
+  object-fit: cover;
+  aspect-ratio: 4/3;
+  border-radius: 6px;
+}
+.pc .merch .tilePhoto[src*="Logo"] {
+  object-fit: contain;
+  padding: 18px;
+  background: color-mix(in srgb, var(--ink) 4%, var(--paper));
+}
+.pc .directory .tilePhoto {
+  width: 100px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+.pc .tile blockquote {
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+.pc .stars {
+  letter-spacing: 0.14em;
+}
+.pc :is(.collection, .faq, .quotes) .tileGrid {
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+.pc :is(.collection, .faq, .quotes) .tile {
+  border: none;
+  border-radius: 0;
+  border-top: 1px solid var(--line);
+  padding: 24px 0;
+}
+.pc .collection .tile {
+  display: grid;
+  grid-template-columns: 125px 1fr auto;
+  align-items: center;
+}
+.pc .collection .tile p {
+  margin-top: 8px;
+}
+.pc .faq details {
+  width: 100%;
+}
+.pc .faq summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  cursor: pointer;
+  font-size: 21px;
+  font-weight: 700;
+}
+.pc .faq details[open] svg {
+  transform: rotate(45deg);
+}
+.pc .faq details[open] a svg {
+  transform: none;
+}
+.pc .faq details p {
+  margin: 15px 0 8px;
+}
+.pc .quotes {
+  background: var(--ink);
+  color: var(--paper);
+}
+.pc .quotes .tile {
+  border-color: currentColor;
+}
+.pc .quotes :is(.extraLink, small) {
+  color: inherit;
+}
+.pc .quotes blockquote {
+  font: 700 clamp(32px, 4.4cqw, 62px)/1.12 var(--display);
+  letter-spacing: -0.035em;
+  max-width: 28ch;
+}
+.pc .stats .tile {
+  background: var(--blue);
+  color: var(--inverse);
+}
+.pc .stats b {
+  font: 700 clamp(50px, 6cqw, 84px)/1.2 var(--display);
+  letter-spacing: -0.055em;
+  max-width: 100%;
+}
+.pc :is(.photos, .videos) .tile {
+  padding: 0;
+  border: none;
+}
+.pc .tile .clip,
+.pc .tile .enlarge {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--ink);
+}
+.pc .tile .enlarge {
+  aspect-ratio: 4/3;
+}
+.pc .tile :is(.clip, .enlarge) img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+.pc .tile .clip img {
+  opacity: 0.65;
+}
+.pc .tile .clip span,
+.pc .tile .enlarge svg,
+.pc .tile dialog button {
+  position: absolute;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 14px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.pc .tile .enlarge svg,
+.pc .tile dialog button {
+  right: 12px;
+  top: 12px;
+  width: 42px;
+  height: 42px;
+  padding: 10px;
+}
+.pc .tile dialog {
+  border: 0;
+  max-width: 92vw;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 12px;
+  border-radius: 8px;
+}
+.pc .tile dialog::backdrop {
+  background: #090819bb;
+}
+.pc .tile dialog img {
+  display: block;
+  max-height: 78vh;
+  max-width: 100%;
+}
+.pc .tile .emptyEntry {
+  font-style: italic;
+  grid-column: 1/-1;
+}
+@container (max-width:680px) {
+  .pc .collection .tile {
+    grid-template-columns: 1fr auto;
+  }
+  .pc .collection .tile small {
+    grid-column: 1/-1;
+  }
+  .pc .tileGrid {
+    gap: 16px;
+  }
+}

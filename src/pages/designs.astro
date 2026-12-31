@@ -1,0 +1,17 @@
+---
+import DesignGallery from "../DesignGallery.jsx"
+import {snapshot} from "../snapshot"
+const saved=await snapshot
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex"/>
+<title>Design library • Poplitically Correct</title>
+<link rel="icon" href="/assets/PC Logo_Icon_RGB.png"/>
+<style is:global>body{margin:0}html{scroll-behavior:auto}</style>
+</head>
+<body><DesignGallery client:only="react" snapshot={saved} connected={!!import.meta.env.PUBLIC_SANITY_PROJECT_ID && import.meta.env.PROD}/></body>
+</html>
