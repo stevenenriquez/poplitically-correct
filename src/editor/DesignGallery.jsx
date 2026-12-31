@@ -18,7 +18,7 @@ import {
   CheckCheck,
   ArrowUp,
 } from "lucide-react";
-import { themes, initial, storageKey, visible } from "./model";
+import { themes, initial, storageKey, visible } from "../lib/model";
 import {
   groups,
   parts,
@@ -33,19 +33,19 @@ import {
   designPatch,
   picksFor,
   readPicks,
-} from "./variants";
-import { SiteHeader, SiteFooter, SiteSection, surfaceProps } from "./Site";
-import { Listening, useListening } from "./Listening";
-import { Episode } from "./Podcast";
-import { Watch } from "./Media";
-import { episodeList } from "./feed";
+} from "../lib/variants";
+import { SiteHeader, SiteFooter, SiteSection, surfaceProps } from "../site/Site";
+import { Listening, useListening } from "../site/Listening";
+import { Episode } from "../site/Podcast";
+import { Watch } from "../site/Media";
+import { episodeList } from "../lib/feed";
 import {
   samples,
   previewSite,
   placeholders,
   sampleEpisode,
-} from "./designSamples";
-import "./gallery.css";
+} from "../lib/designSamples";
+import "../styles/gallery.css";
 
 function loadBase(snapshot, connected) {
   if (connected) return snapshot || initial;

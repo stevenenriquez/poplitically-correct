@@ -2,15 +2,15 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import sharp from "sharp";
 import episodes from "../../data/episodes.json";
-import { snapshot } from "../../snapshot";
-import { initial } from "../../model";
+import { snapshot } from "../../lib/snapshot";
+import { initial } from "../../lib/model";
 import {
   socialCardSvg,
   COVER_SIZE,
   COVER_RADIUS,
   COVER_X,
   COVER_Y,
-} from "../../socialCard";
+} from "../../lib/socialCard";
 
 export function getStaticPaths() {
   return episodes.map((episode) => ({

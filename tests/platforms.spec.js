@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 import episodes from "../src/data/episodes.json" with { type: "json" };
-import { initial, storageKey } from "../src/model.js";
+import { initial, storageKey } from "../src/lib/model.js";
 test("Listen on opens the matching episode in a new tab from the archive and detail page", async ({
   page,
   context,

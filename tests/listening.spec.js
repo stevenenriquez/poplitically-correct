@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 import episodes from "../src/data/episodes.json" with { type: "json" };
-import { initial, storageKey, themes } from "../src/model.js";
+import { initial, storageKey, themes } from "../src/lib/model.js";
 const first = episodes[0];
 const url = "/episodes/" + first.id + "/";
 const button = (page, name) => page.getByRole("button", { name, exact: true });

@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 import episodes from "../src/data/episodes.json" with { type: "json" };
-import { initial, storageKey } from "../src/model.js";
+import { initial, storageKey } from "../src/lib/model.js";
 const button = (p, name) => p.getByRole("button", { name, exact: true });
 async function ready(p, url) {
   await p.goto(url);

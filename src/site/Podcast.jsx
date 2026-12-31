@@ -1,7 +1,7 @@
-import { choice } from "./variants";
+import { choice } from "../lib/variants";
 import ListenOn from "./ListenOn";
-import { episodeTitle } from "./library";
-import { episodeList } from "./feed";
+import { episodeTitle } from "../lib/library";
+import { episodeList } from "../lib/feed";
 import React, { useState, useContext, useEffect, useRef } from "react";
 import {
   ArrowLeft,
@@ -26,9 +26,9 @@ import {
   chapters,
   sources,
   related,
-} from "./library";
-import { imageSrc, visible } from "./model";
-import { linkFor, videoId } from "./catalog";
+} from "../lib/library";
+import { imageSrc, visible } from "../lib/model";
+import { linkFor, videoId } from "../lib/catalog";
 import { Video, Cover, mediaFor } from "./Media";
 export function Archive({ s, site }) {
   const episodes = episodeList(site);

@@ -1,7 +1,7 @@
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { test, expect } from "@playwright/test";
-import { modules, initial, storageKey, themes } from "../src/model.js";
+import { modules, initial, storageKey, themes } from "../src/lib/model.js";
 import {
   parts,
   partTitle,
@@ -9,7 +9,7 @@ import {
   encodePicks,
   decodePicks,
   picksFor,
-} from "../src/variants.js";
+} from "../src/lib/variants.js";
 
 test("The approved Press design is the default for new and unstyled sites", () => {
   for (const doc of [initial, { theme: "press" }]) {

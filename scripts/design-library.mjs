@@ -20,7 +20,7 @@ const result = await build({
           return `
         import React from 'react';
         import {createRoot} from 'react-dom/client';
-        import DesignGallery from './src/DesignGallery.jsx';
+        import DesignGallery from './src/editor/DesignGallery.jsx';
         createRoot(document.getElementById('gallery')).render(<DesignGallery />);
       `;
       },

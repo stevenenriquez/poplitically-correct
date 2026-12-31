@@ -10,8 +10,8 @@ import {
   AudioLines,
   X,
 } from "lucide-react";
-import { time } from "./library";
-import "./deck.css";
+import { time } from "../lib/library";
+import "../styles/deck.css";
 
 const bars = Array.from({ length: 100 }, (_, i) => (
   <i

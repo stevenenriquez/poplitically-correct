@@ -1,5 +1,5 @@
-import { duplicateSection, modules, imageSrc, defaults, uid } from "./model";
-import { episodeList } from "./feed";
+import { duplicateSection, modules, imageSrc, defaults, uid } from "../lib/model";
+import { episodeList } from "../lib/feed";
 import React, { useEffect, useRef, useState } from "react";
 import {
   ChevronUp,
@@ -14,7 +14,7 @@ import {
   X,
 } from "lucide-react";
 
-import { linkFor, supportedVideo } from "./catalog";
+import { linkFor, supportedVideo } from "../lib/catalog";
 import {
   chapters,
   sources,
@@ -23,9 +23,9 @@ import {
   topics,
   date,
   season,
-} from "./library";
-import { mediaFor } from "./Media";
-import { preset, navUrl, pageUrl } from "./navigation";
+} from "../lib/library";
+import { mediaFor } from "../site/Media";
+import { preset, navUrl, pageUrl } from "../lib/navigation";
 const key = () => uid("k");
 
 export function managementIssue(doc) {

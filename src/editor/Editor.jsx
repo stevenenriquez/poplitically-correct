@@ -1,7 +1,7 @@
 import DesignEditor, { incomingCode, SectionLayout } from "./DesignEditor";
-import { designName, layoutOf } from "./variants";
+import { designName, layoutOf } from "../lib/variants";
 import Appearance from "./Appearance";
-import { duplicateSection, uid } from "./model";
+import { duplicateSection, uid } from "../lib/model";
 import {
   Dashboard,
   PodcastSettings,
@@ -9,9 +9,9 @@ import {
   Review,
   PublishDialog,
 } from "./Dashboard";
-import { useRecovery, differences } from "./recovery";
+import { useRecovery, differences } from "../lib/recovery";
 import { Redo2, History, Copy } from "lucide-react";
-import { episodeList } from "./feed";
+import { episodeList } from "../lib/feed";
 import {
   EpisodeEditor,
   Pages,
@@ -19,11 +19,11 @@ import {
   Navigation,
   managementIssue,
 } from "./Management";
-import { readRoute, pageUrl } from "./navigation";
-import { path, find } from "./library";
-import { catalog, newEntries, entryIssue } from "./catalog";
+import { readRoute, pageUrl } from "../lib/navigation";
+import { path, find } from "../lib/library";
+import { catalog, newEntries, entryIssue } from "../lib/catalog";
 import EntryEditor, { SectionPicker } from "./EntryEditor";
-import { policyFor } from "./policyDefaults";
+import { policyFor } from "../lib/policyDefaults";
 import React, { useEffect, useState, useRef } from "react";
 import {
   ArrowLeft,
@@ -54,11 +54,11 @@ import {
   safe,
   visible,
   imageSrc,
-} from "./model";
+} from "../lib/model";
 
-import Site from "./Site";
+import Site from "../site/Site";
 import PreviewPip from "./PreviewPip";
-import "./editor.css";
+import "../styles/editor.css";
 function readLocal() {
   try {
     return JSON.parse(localStorage.getItem(storageKey)) || initial;

@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { Plus, ChevronDown, ChevronUp, Trash2, Search, X } from "lucide-react";
-import { catalog, entry, entryIssue, moduleGroups } from "./catalog";
-import { modules, imageSrc } from "./model";
+import { catalog, entry, entryIssue, moduleGroups } from "../lib/catalog";
+import { modules, imageSrc } from "../lib/model";
 
 export function SectionPicker({ add }) {
   const [query, set] = useState("");

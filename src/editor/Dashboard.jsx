@@ -14,12 +14,12 @@ import {
   ArrowRight,
   ChevronRight,
 } from "lucide-react";
-import { episodeList, checkFeed, feedUrl } from "./feed";
-import { date, season, extraFor } from "./library";
-import { mediaFor } from "./Media";
-import { themes, imageSrc, links, initial, safe } from "./model";
-import { differences } from "./recovery";
-import "./admin.css";
+import { episodeList, checkFeed, feedUrl } from "../lib/feed";
+import { date, season, extraFor } from "../lib/library";
+import { mediaFor } from "../site/Media";
+import { themes, imageSrc, links, initial, safe } from "../lib/model";
+import { differences } from "../lib/recovery";
+import "../styles/admin.css";
 
 export function Dashboard({
   doc,

@@ -1,4 +1,4 @@
-import { choice, designName } from "./variants";
+import { choice, designName } from "../lib/variants";
 import React, {
   createContext,
   useContext,
@@ -8,8 +8,8 @@ import React, {
 } from "react";
 import { Play, Pause, Heart } from "lucide-react";
 import Deck from "./Deck";
-import { imageSrc, visible } from "./model";
-import { extraFor, path, time } from "./library";
+import { imageSrc, visible } from "../lib/model";
+import { extraFor, path, time } from "../lib/library";
 const key = "poplitically.listener.v1";
 export const Listening = createContext(null);
 function AudioDeck({ audio, seek, episode, ...controls }) {

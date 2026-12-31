@@ -1,4 +1,4 @@
-import snapshot from "./data/episodes.json";
+import snapshot from "../data/episodes.json";
 export const feedUrl = "https://anchor.fm/s/1004fde1c/podcast/rss";
 export function episodeList(doc) {
   const additions =

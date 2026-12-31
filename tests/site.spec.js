@@ -1,5 +1,5 @@
 import { test, expect } from "@playwright/test";
-import { modules, themes } from "../src/model.js";
+import { modules, themes } from "../src/lib/model.js";
 import episodes from "../src/data/episodes.json" with { type: "json" };
 test("search and open episode with show notes", async ({ page }) => {
   await page.goto("/");

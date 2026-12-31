@@ -1,8 +1,8 @@
 import React, { useRef, useState } from "react";
 import { ArrowUpRight, Headphones, X } from "lucide-react";
-import { links, safe, initial } from "./model";
-import { episodeTitle, extraFor } from "./library";
-import { spotifyId, videoId } from "./catalog";
+import { links, safe, initial } from "../lib/model";
+import { episodeTitle, extraFor } from "../lib/library";
+import { spotifyId, videoId } from "../lib/catalog";
 
 function destinations(site, e) {
   const video = extraFor(site, e);

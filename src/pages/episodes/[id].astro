@@ -1,5 +1,5 @@
 ---
-import Page from '../../Page.astro'
+import Page from '../../layouts/Page.astro'
 import episodes from '../../data/episodes.json'
 export function getStaticPaths(){return episodes.map(episode=>({params:{id:episode.id},props:{episode}}))}
 ---

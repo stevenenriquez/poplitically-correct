@@ -1,7 +1,7 @@
 import React from "react";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
-import { policyFor } from "./policyDefaults";
-import { safe } from "./model";
+import { policyFor } from "../lib/policyDefaults";
+import { safe } from "../lib/model";
 
 export default function Privacy({ site }) {
   const { title, updated, intro, sections, email } = policyFor(site);

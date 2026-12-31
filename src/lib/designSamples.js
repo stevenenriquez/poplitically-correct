@@ -1,6 +1,6 @@
 import { catalog, newEntries } from "./catalog";
 import { defaults, initial } from "./model";
-import episodes from "./data/episodes.json";
+import episodes from "../data/episodes.json";
 import { parts } from "./variants";
 
 // This file belongs to the design gallery only. The editor imports style IDs,

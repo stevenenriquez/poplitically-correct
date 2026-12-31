@@ -1,5 +1,5 @@
-import { parts, letters } from "./src/variants";
-import { catalog } from "./src/catalog";
+import { parts, letters } from "./src/lib/variants";
+import { catalog } from "./src/lib/catalog";
 const entries = Object.entries(catalog).map(([key, spec]) => ({
   name: key + "Entry",
   title: spec.unit,
@@ -12,8 +12,8 @@ const entries = Object.entries(catalog).map(([key, spec]) => ({
 }));
 import React from "react";
 import { defineConfig, useClient } from "sanity";
-import Editor from "./src/Editor";
-import { links, modules, themes } from "./src/model";
+import Editor from "./src/editor/Editor";
+import { links, modules, themes } from "./src/lib/model";
 const types = Object.entries(modules).map(([name, [title, fields]]) => ({
   name,
   title,

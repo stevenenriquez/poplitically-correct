@@ -7,7 +7,7 @@ import {
   ChevronUp,
   X,
 } from "lucide-react";
-import Site from "./Site";
+import Site from "../site/Site";
 
 const DESKTOP_W = 1280;
 const DESKTOP_H = 800;

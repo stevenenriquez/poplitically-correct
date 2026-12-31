@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { Check, Plus, Eye } from "lucide-react";
-import { themes } from "./model";
+import { themes } from "../lib/model";
 import {
   parts,
   partTitle,
@@ -13,7 +13,7 @@ import {
   designPatch,
   encodePicks,
   picksFor,
-} from "./variants";
+} from "../lib/variants";
 
 const SITE_PARTS = [
   ["player", "Appears when playing"],

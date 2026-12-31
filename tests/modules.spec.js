@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
-import { catalog } from "../src/catalog.js";
-import { themes } from "../src/model.js";
+import { catalog } from "../src/lib/catalog.js";
+import { themes } from "../src/lib/model.js";
 import episodes from "../src/data/episodes.json" with { type: "json" };
 const demo = {
   videos: { name: "Studio clip", url: "https://youtu.be/abcdefghijk" },

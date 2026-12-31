@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { Plus, X } from "lucide-react";
-import { design, fonts, contrast } from "./design";
-import { themes, imageSrc, uid } from "./model";
-import { picksFor } from "./variants";
+import { design, fonts, contrast } from "../lib/design";
+import { themes, imageSrc, uid } from "../lib/model";
+import { picksFor } from "../lib/variants";
 
 const fontFamily = {
   oswald: '"Oswald Variable", sans-serif',

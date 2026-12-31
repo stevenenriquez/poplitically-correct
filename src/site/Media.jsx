@@ -1,6 +1,6 @@
-import { choice } from "./variants";
-import { episodeTitle } from "./library";
-import { episodeList } from "./feed";
+import { choice } from "../lib/variants";
+import { episodeTitle } from "../lib/library";
+import { episodeList } from "../lib/feed";
 import React, { useContext, useState, useEffect, useId } from "react";
 import {
   ArrowUpRight,
@@ -9,12 +9,12 @@ import {
   Headphones,
   ExternalLink,
 } from "lucide-react";
-import { videoId, spotifyId } from "./catalog";
-import { imageSrc } from "./model";
-import { extraFor, path, date } from "./library";
+import { videoId, spotifyId } from "../lib/catalog";
+import { imageSrc } from "../lib/model";
+import { extraFor, path, date } from "../lib/library";
 import { Listening } from "./Listening";
 
-import "./media.css";
+import "../styles/media.css";
 
 function fallbackArt(event) {
   const img = event.currentTarget;

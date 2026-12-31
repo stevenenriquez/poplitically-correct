@@ -1,5 +1,5 @@
-import { path } from "./library";
-import { episodeList } from "./feed";
+import { path } from "../lib/library";
+import { episodeList } from "../lib/feed";
 import { Video } from "./Media";
 import React, { useState, useRef } from "react";
 import {
@@ -14,9 +14,9 @@ import {
   Headphones,
 } from "lucide-react";
 
-import { imageSrc } from "./model";
-import { catalog, linkFor, videoId, validMail, entryIssue } from "./catalog";
-import "./extras.css";
+import { imageSrc } from "../lib/model";
+import { catalog, linkFor, videoId, validMail, entryIssue } from "../lib/catalog";
+import "../styles/extras.css";
 
 function Listen({ episode: e }) {
   return (

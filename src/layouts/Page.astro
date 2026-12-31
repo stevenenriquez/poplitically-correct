@@ -1,9 +1,9 @@
 ---
-import Site from './Site.jsx'
-import { snapshot as published } from './snapshot'
-import {metadata} from "./metadata"
-import { imageSrc, initial } from './model'
-import { design } from './design'
+import Site from '../site/Site.jsx'
+import { snapshot as published } from '../lib/snapshot'
+import {metadata} from "../lib/metadata"
+import { imageSrc, initial } from '../lib/model'
+import { design } from '../lib/design'
 const snapshot=await published
 const paper=design(snapshot||initial).paper
 const {episode,privacy,watch,missing}=Astro.props

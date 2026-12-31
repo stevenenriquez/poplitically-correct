@@ -1,12 +1,12 @@
-import { design, styling } from "./design";
-import { episodeTitle, extraFor } from "./library";
-import { episodeList } from "./feed";
+import { design, styling } from "../lib/design";
+import { episodeTitle, extraFor } from "../lib/library";
+import { episodeList } from "../lib/feed";
 import { Watch, mediaFor } from "./Media";
 import { Archive, Episode } from "./Podcast";
 import { Listening, useListening } from "./Listening";
-import { useRoute, preset, navUrl } from "./navigation";
-import { path, time, date } from "./library";
-import { catalog } from "./catalog";
+import { useRoute, preset, navUrl } from "../lib/navigation";
+import { path, time, date } from "../lib/library";
+import { catalog } from "../lib/catalog";
 import Extras from "./Extras";
 import Privacy from "./Privacy";
 import React, { useState, useEffect, useRef } from "react";
@@ -19,14 +19,14 @@ import {
   X,
 } from "lucide-react";
 
-import { initial, links, visible, safe, imageSrc, storageKey } from "./model";
+import { initial, links, visible, safe, imageSrc, storageKey } from "../lib/model";
 import "@fontsource-variable/oswald/index.css";
 import "@fontsource-variable/dm-sans/index.css";
 import "@fontsource-variable/fraunces/index.css";
-import "./site.css";
-import "./podcast.css";
-import "./variants.css";
-import { choice, layoutOf } from "./variants";
+import "../styles/site.css";
+import "../styles/podcast.css";
+import "../styles/variants.css";
+import { choice, layoutOf } from "../lib/variants";
 import ListenOn from "./ListenOn";
 
 export function surfaceProps(site) {
